@@ -1,0 +1,45 @@
+REM ==================================================
+REM Tally Auto Fetch - Desktop Application Setup
+REM ==================================================
+REM 
+REM STEP 1: Run the Executable
+REM =============================================
+REM Navigate to the "dist" folder
+REM Double-click "TallyAutoFetch.exe"
+REM The application will launch immediately
+REM
+REM STEP 2: Configuration Files Required
+REM =============================================
+REM Before first use, you need:
+REM
+REM 1. service_account.json
+REM    - Download from Google Cloud Console
+REM    - Service Account JSON key file
+REM    - Place in the same folder as TallyAutoFetch.exe
+REM
+REM 2. sheet_id.txt
+REM    - Create a new Google Sheet
+REM    - Copy the Sheet ID from URL
+REM    - Save in a text file named "sheet_id.txt"
+REM    - Place in the same folder as TallyAutoFetch.exe
+REM
+REM STEP 3: Share Google Sheet
+REM =============================================
+REM 1. Go to your Google Sheet
+REM 2. Click "Share"
+REM 3. Add the service account email address
+REM 4. Grant Editor access
+REM
+REM STEP 4: Start the Application
+REM =============================================
+REM 1. Double-click TallyAutoFetch.exe
+REM 2. Click "Fetch Now" to test
+REM 3. Or click "Auto Start" for automatic hourly fetch
+REM
+REM NOTES:
+REM - Tally ERP must be running on your network
+REM - Tally port 9000 must be accessible
+REM - Stable internet connection required
+REM - Works on ALL Windows computers
+REM
+REM ==================================================

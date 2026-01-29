@@ -1,0 +1,25 @@
+# Sensitive files
+service_account.json
+sheet_id.txt
+companies.txt
+
+# Environment
+.venv/
+venv/
+*.env
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build files
+build/
+dist/
+*.spec
+
+# Export data
+export_data/
